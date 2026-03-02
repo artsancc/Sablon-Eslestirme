@@ -25,8 +25,10 @@ Numpy
 pip install opencv-python numpy
 
 #Input
+
 ![kaynak](https://github.com/user-attachments/assets/eed5c143-48cf-4742-b422-c5478eb39106)
 ![sablon](https://github.com/user-attachments/assets/def115da-2089-4fc5-97b5-34c3699d6f3d)
 
 #Output
+
 ![sonuc](https://github.com/user-attachments/assets/4f728c36-1c34-4987-92d1-6aa7dc7ab52b)
